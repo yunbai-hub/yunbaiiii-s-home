@@ -1,0 +1,23 @@
+# Keil MDK-ARM build artifacts & user config
+Objects/
+Listings/
+DebugConfig/
+RTE/
+*.o
+*.d
+*.crf
+*.axf
+*.lnp
+*.sct
+*.htm
+*.dep
+*.lst
+*.uvguix.*
+build_output.txt
+EventRecorderStub.scvd
+
+# OS & editor files
+__MACOSX/
+.DS_Store
+Thumbs.db
+*.log
